@@ -110,7 +110,7 @@ This appendix is mainly used to explain the output target power of {IDF_TARGET_N
       * - 15
         - 20
 
-.. only:: esp32h2
+.. only:: esp32h2 or esp32h21 or esp32h4
 
   .. list-table:: {IDF_TARGET_NAME} 802.15.4 TX Power Level
       :widths: 30 50
@@ -149,3 +149,45 @@ This appendix is mainly used to explain the output target power of {IDF_TARGET_N
         - 18
       * - 15
         - 20
+
+
+
+.. only:: esp32s31
+
+  .. list-table:: {IDF_TARGET_NAME} 802.15.4 Transmit Power Levels
+      :widths: 30 50
+
+      * - Power Level
+        - 802.15.4 Power (dBm)
+      * - 0
+        - -18
+      * - 1
+        - -18
+      * - 2
+        - -18
+      * - 3
+        - -15
+      * - 4
+        - -12
+      * - 5
+        - -9
+      * - 6
+        - -6
+      * - 7
+        - -3
+      * - 8
+        - 0
+      * - 9
+        - 3
+      * - 10
+        - 6
+      * - 11
+        - 9
+      * - 12
+        - 12
+      * - 13
+        - 15
+      * - 14
+        - 18
+      * - 15
+        - 18

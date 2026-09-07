@@ -291,6 +291,39 @@ Wi-Fi 接收性能测试
 
 
 
+.. only:: esp32s31
+
+    .. list-table:: ESP32-S31 Wi-Fi 目标发射功率
+        :widths: 30 50
+
+        * - 速率
+          - ESP32-S31 Wi-Fi 目标功率 (dBm)
+        * - 11b 1M
+          - 21
+        * - 11b 11M
+          - 21
+        * - 11g 6M
+          - 20
+        * - 11g 54M
+          - 18
+        * - HT20-11n MCS0
+          - 20
+        * - HT20-11n MCS7
+          - 17
+        * - HE20-11ax MCS0
+          - 20
+        * - HE20-11ax MCS7
+          - 17
+        * - HE20-11ax MCS9
+          - 14
+        * - HT40-11n MCS0
+          - 19
+        * - HT40-11n MCS7
+          - 17
+
+
+
+
 .. only:: esp32c5
 
     .. list-table:: ESP32-C5 2.4G Wi-Fi 目标发射功率

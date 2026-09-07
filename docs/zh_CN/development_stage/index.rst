@@ -3,7 +3,7 @@
 
 :link_to_translation:`en:[English]`
 
-{IDF_TARGET_BT_BLE_OPTION: default="低功耗蓝牙", esp32="蓝牙及低功耗蓝牙"}
+{IDF_TARGET_BT_BLE_OPTION:default="低功耗蓝牙", esp32="蓝牙及低功耗蓝牙"}
 
 为了确保您的产品符合相关的 `RF 认证`_ 要求，本仓库为 RF 测试提供了测试工具和指南，确保产品符合全球标准和行业认证。
 
@@ -15,18 +15,18 @@ RF 测试工具
 RF 测试项目
 ================
 
-.. only:: not esp32h2
+.. only:: not esp32h2 and not esp32h21 and not esp32h4
 
    Wi-Fi 测试
    ------------------
 
    - :doc:`Wi-Fi 非信令测试 <rf_test_items/wifi_non_signaling_test>` 也叫定频测试，在不建立实际数据连接的情况下，直接控制设备发射特定信号，用于评估设备的射频性能，如发射功率、频谱质量和误码率等，以确保设备在各种环境中的无线通信质量。
 
-.. only:: not esp32h2 and not esp8266
+.. only:: not esp32h2 and not esp32h21 and not esp32h4 and not esp8266
 
    - :doc:`Wi-Fi 信令测试 <rf_test_items/wifi_signaling_test>` 用于评估和验证无线网络设备 Wi-Fi 信令功能，主要用于确保设备在各种操作环境中能够稳定可靠地通信。Wi-Fi 信令测试通常用于设备的 OTA (Over-The-Air) 性能评估，包括 TRP（Total Radiated Power，总辐射功率）和 TIS（Total Isotropic Sensitivity，总各向同性灵敏度）测试。
 
-.. only:: not esp32h2
+.. only:: not esp32h2 and not esp32h21 and not esp32h4
 
    - :doc:`Wi-Fi 自适应测试 <rf_test_items/wifi_adaptivity_test>` 模拟不同的网络条件和负载情况，测试设备在实时调整传输速率、信道和功率等参数时的响应能力，从而优化无线网络性能和稳定性。
 
@@ -47,9 +47,9 @@ RF 测试项目
 
 .. only:: not esp8266 and not esp32 and not esp32s2
 
-   - :doc:`低功耗蓝牙自适应测试 <rf_test_items/ble_adaptivity_test>` 确保设备以跳频方式工作且低功耗蓝牙信号的功率谱密度 (Power Spectral Density, PSD) 大于 10 dBm/MHz 时，满足一定的参数要求，从而避免对其他无线设备造成干扰。
+   - :doc:`低功耗蓝牙自适应测试 <rf_test_items/ble_adaptivity_test>` 确保设备以跳频方式工作且低功耗蓝牙信号的功率谱密度 (power spectral density, PSD) 大于 10 dBm/MHz 时，满足一定的参数要求，从而避免对其他无线设备造成干扰。
 
-.. only:: esp32c6 or esp32h2
+.. only:: esp32c6 or esp32c5 or esp32s31 or esp32h2 or esp32h21 or esp32h4
 
    802.15.4 测试
    -------------------
@@ -117,7 +117,7 @@ RF 认证
         - --
         - --
 
-.. only:: not esp8266 and not esp32 and not esp32s2 and not esp32c6 and not esp32h2
+.. only:: not esp8266 and not esp32 and not esp32s2 and not esp32c6 and not esp32s31 and not esp32h2 and not esp32h21 and not esp32h4
 
    .. list-table:: RF 认证测试项目
       :header-rows: 1
@@ -155,7 +155,7 @@ RF 认证
         - --
         - --
 
-.. only:: esp32c6
+.. only:: esp32c6 or esp32s31
 
    .. list-table:: RF 认证测试项目
       :header-rows: 1
@@ -197,7 +197,7 @@ RF 认证
         - Y
         - Y
 
-.. only:: esp32h2
+.. only:: esp32h2 or esp32h21 or esp32h4
 
    .. list-table:: RF 认证测试项目
       :header-rows: 1
@@ -227,13 +227,13 @@ RF 认证
         - Y
         - Y
 
-.. only:: not esp32h2 and not esp8266
+.. only:: not esp32h2 and not esp32h21 and not esp32h4 and not esp8266
 
    .. note::
 
       :doc:`Wi-Fi 信令测试 <rf_test_items/wifi_signaling_test>` 不用于标准的 RF 认证测试项目，通常用于评估设备的 OTA 性能。
 
-.. only:: esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3
+.. only:: esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3 or esp32s31
 
    WFA 认证与测试指南
    ==================================

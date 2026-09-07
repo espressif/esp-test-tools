@@ -7,7 +7,7 @@ The Wi-Fi Adaptivity Test evaluates a device's ability to make real-time adjustm
 
 .. note::
 
-  If the power spectral density (PSD) of the Wi-Fi signal is higher than 10 dBm/MHz, the adaptivity test should choose the Listen Before Talk (LBT) mechanism based on non-hopping load.
+  If the power spectral density (PSD) of the Wi-Fi signal is higher than 10 dBm/MHz, the adaptivity test should choose the listen before talk (LBT) mechanism based on non-hopping load.
 
 .. include:: wifi_blocking_adaptivity_test_setup.inc
 

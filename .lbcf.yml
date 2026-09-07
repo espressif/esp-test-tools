@@ -518,3 +518,140 @@ documents:
       document_summary: 本文档旨在为基于 ESP32-P4 系列芯片与模组的产品开发与量产提供技术支持与资源参考。
       notify_subscribers: false
       visibility_on_website: show
+#######################################################
+# 21. ESP32-S31 Test Tools and Guidelines
+#######################################################
+    - document_name: ESP32-S31 Test Tools and Guidelines
+      doc_id:
+      translation_docid:
+      product_name:
+        - ESP32-S31 SoC Series
+        - ESP32-S31 Module Series
+      product_name_old_website:
+        - ESP32-S31
+      soc_series_base_filter: ESP32-S31
+      document_type: guide
+      document_type_old_website: guide
+      version: latest
+      revision_date:
+      language: en
+      document_storage: docs
+      document_link: https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32s31/index.html
+      document_summary: This document provides resources to support the development and production of products based on ESP32-S31 series of chips and modules.
+      notify_subscribers: true
+      visibility_on_website: show
+
+#######################################################
+# 22. ESP32-S31 测试工具与指南
+#######################################################
+    - document_name: ESP32-S31 测试工具与指南
+      doc_id:
+      translation_docid:
+      product_name:
+        - ESP32-S31 SoC Series
+        - ESP32-S31 Module Series
+      product_name_old_website:
+        - ESP32-S31
+      soc_series_base_filter: ESP32-S31
+      document_type: guide
+      document_type_old_website: guide
+      version: latest
+      revision_date:
+      language: cn
+      document_storage: docs
+      document_link: https://docs.espressif.com/projects/esp-test-tools/zh_CN/latest/esp32s31/index.html
+      document_summary: 本文档旨在为基于 ESP32-S31 系列芯片与模组的产品开发与量产提供技术支持与资源参考。
+      notify_subscribers: true
+      visibility_on_website: show
+
+#######################################################
+# 23. ESP32-H21 Test Tools and Guidelines
+#######################################################
+    - document_name: ESP32-H21 Test Tools and Guidelines
+      doc_id:
+      translation_docid:
+      product_name:
+        - ESP32-H21 SoC Series
+        - ESP32-H21 Module Series
+      product_name_old_website:
+        - ESP32-H21 Series
+      soc_series_base_filter: ESP32-H21
+      document_type: guide
+      document_type_old_website: guide
+      version: latest
+      revision_date:
+      language: en
+      document_storage: docs
+      document_link: https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32h21/index.html
+      document_summary: This document provides resources to support the development and production of products based on ESP32-H21 series of chips and modules.
+      notify_subscribers: true
+      visibility_on_website: show
+
+#######################################################
+# 24. ESP32-H21 测试工具与指南
+#######################################################
+    - document_name: ESP32-H21 测试工具与指南
+      doc_id:
+      translation_docid:
+      product_name:
+        - ESP32-H21 SoC Series
+        - ESP32-H21 Module Series
+      product_name_old_website:
+        - ESP32-H21 Series
+      soc_series_base_filter: ESP32-H21
+      document_type: guide
+      document_type_old_website: guide
+      version: latest
+      revision_date:
+      language: cn
+      document_storage: docs
+      document_link: https://docs.espressif.com/projects/esp-test-tools/zh_CN/latest/esp32h21/index.html
+      document_summary: 本文档旨在为基于 ESP32-H21 系列芯片与模组的产品开发与量产提供技术支持与资源参考。
+      notify_subscribers: true
+      visibility_on_website: show
+
+#######################################################
+# 25. ESP32-H4 Test Tools and Guidelines
+#######################################################
+    - document_name: ESP32-H4 Test Tools and Guidelines
+      doc_id:
+      translation_docid:
+      product_name:
+        - ESP32-H4 SoC Series
+        - ESP32-H4 Module Series
+      product_name_old_website:
+        - ESP32-H4 Series
+      soc_series_base_filter: ESP32-H4
+      document_type: guide
+      document_type_old_website: guide
+      version: latest
+      revision_date:
+      language: en
+      document_storage: docs
+      document_link: https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32h4/index.html
+      document_summary: This document provides resources to support the development and production of products based on ESP32-H4 series of chips and modules.
+      notify_subscribers: true
+      visibility_on_website: show
+
+#######################################################
+# 26. ESP32-H4 测试工具与指南
+#######################################################
+    - document_name: ESP32-H4 测试工具与指南
+      doc_id:
+      translation_docid:
+      product_name:
+        - ESP32-H4 SoC Series
+        - ESP32-H4 Module Series
+      product_name_old_website:
+        - ESP32-H4 Series
+      soc_series_base_filter: ESP32-H4
+      document_type: guide
+      document_type_old_website: guide
+      version: latest
+      revision_date:
+      language: cn
+      document_storage: docs
+      document_link: https://docs.espressif.com/projects/esp-test-tools/zh_CN/latest/esp32h4/index.html
+      document_summary: 本文档旨在为基于 ESP32-H4 系列芯片与模组的产品开发与量产提供技术支持与资源参考。
+      notify_subscribers: true
+      visibility_on_website: show

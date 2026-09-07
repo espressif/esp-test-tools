@@ -7,7 +7,7 @@ Wi-Fi 自适应测试模拟不同的网络条件和负载情况，测试设备�
 
 .. note::
 
-  如果 Wi-Fi 信号的功率谱密度 (Power Spectral Density, PSD) 高于 10 dBm/MHz，自适应测试应选择基于负载非跳频的发射前搜寻机制 (Listen Before Talk, LBT)。
+  如果 Wi-Fi 信号的功率谱密度 (power spectral density, PSD) 高于 10 dBm/MHz，自适应测试应选择基于负载非跳频的发射前搜寻机制 (listen before talk, LBT)。
 
 .. include:: wifi_blocking_adaptivity_test_setup.inc
 

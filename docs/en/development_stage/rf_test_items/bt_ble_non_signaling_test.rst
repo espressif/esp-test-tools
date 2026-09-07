@@ -1,4 +1,4 @@
-{IDF_TARGET_BT_BLE_OPTION: default="Bluetooth LE", esp32="Bluetooth and Bluetooth LE"}
+{IDF_TARGET_BT_BLE_OPTION:default="Bluetooth LE", esp32="Bluetooth and Bluetooth LE", esp32s31="Bluetooth and Bluetooth LE"}
 
 {IDF_TARGET_BT_BLE_OPTION} Non-Signaling Test
 ==============================================
@@ -14,7 +14,7 @@ Start Testing
 
 .. _ble-non-signalling-test:
 
-.. only:: esp32
+.. only:: esp32 or esp32s31
 
     Bluetooth/Bluetooth LE TX Performance Test
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -265,64 +265,19 @@ This appendix provides reference for RF debugging or testing.
         * - 15
           - 20
 
-    Bluetooth LE 5.0 PHY Channel and Index
+
+.. only:: esp32c2 or esp32c3 or esp32s3 or esp32h2 or esp32h21 or esp32h4
+
+    Bluetooth LE Transmit Power Levels
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-    For Bluetooth LE, the EspRFTestTool toolkit uses the channel index to identify channels.
+    The following table mainly describes the power levels and corresponding target power of {IDF_TARGET_NAME} {IDF_TARGET_BT_BLE_OPTION} for RF debugging or test reference.
 
-    .. list-table:: {IDF_TARGET_NAME} Bluetooth LE 5.0 PHY Channel and Index
-        :widths: 50 60 50
-
-        * - PHY Channel
-          - RF Center Frequency (MHz)
-          - Channel Index
-        * - 0
-          - 2402
-          - 37
-        * - 1
-          - 2404
-          - 0
-        * - 2
-          - 2406
-          - 1
-        * - ...
-          - ...
-          - ...
-        * - 11
-          - 2424
-          - 10
-        * - 12
-          - 2426
-          - 38
-        * - 13
-          - 2428
-          - 11
-        * - 14
-          - 2430
-          - 12
-        * - ...
-          - ...
-          - ...
-        * - 38
-          - 2478
-          - 36
-        * - 39
-          - 2480
-          - 39
-
-
-.. only:: esp32c2 or esp32c3 or esp32s3 or esp32h2
-
-    Bluetooth LE TX Power Level
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-    This table shows the mapping between power levels and their target power for {IDF_TARGET_BT_BLE_OPTION} on {IDF_TARGET_NAME}, serving as a reference for RF debugging or testing.
-
-    .. list-table:: {IDF_TARGET_NAME} Bluetooth LE TX Power Level
+    .. list-table:: {IDF_TARGET_NAME} Bluetooth LE Transmit Power Levels
         :widths: 40 60
 
         * - Power Level
-          - Bluetooth LE TX Power (dBm)
+          - Bluetooth LE Transmit Power (dBm)
         * - 0
           - -24
         * - 1
@@ -356,12 +311,79 @@ This appendix provides reference for RF debugging or testing.
         * - 15
           - 20
 
-    Bluetooth LE 5.0 PHY Channel and Index
+
+.. only:: esp32s31
+
+    Bluetooth and Bluetooth LE TX Power Level
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+    This table shows the mapping between power levels and their target power for {IDF_TARGET_BT_BLE_OPTION} on {IDF_TARGET_NAME}, serving as a reference for RF debugging or testing.
+
+    .. list-table:: {IDF_TARGET_NAME} Bluetooth/Bluetooth LE TX Power Level
+        :widths: 40 60 60
+
+        * - Power Level
+          - Bluetooth LE TX Power (dBm)
+          - Classic Bluetooth Transmit Power (dBm)
+        * - 0
+          - -18
+          - -18
+        * - 1
+          - -18
+          - -18
+        * - 2
+          - -18
+          - -18
+        * - 3
+          - -15
+          - -15
+        * - 4
+          - -12
+          - -12
+        * - 5
+          - -9
+          - -9
+        * - 6
+          - -6
+          - -6
+        * - 7
+          - -3
+          - -3
+        * - 8
+          - 0
+          - 0
+        * - 9
+          - 3
+          - 3
+        * - 10
+          - 6
+          - 6
+        * - 11
+          - 9
+          - 9
+        * - 12
+          - 12
+          - 12
+        * - 13
+          - 15
+          - 15
+        * - 14
+          - 18
+          - 18
+        * - 15
+          - 20
+          - /
+
+
+
+.. only:: not esp32
+
+    Bluetooth LE 5.0+ PHY Channel and Index
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     For Bluetooth LE, the EspRFTestTool toolkit uses the channel index to identify channels.
 
-    .. list-table::  {IDF_TARGET_NAME} Bluetooth LE 5.0 PHY Channel and Index
+    .. list-table::  {IDF_TARGET_NAME} Bluetooth LE 5.0+ PHY Channel and Index
         :widths: 50 60 50
 
         * - PHY Channel

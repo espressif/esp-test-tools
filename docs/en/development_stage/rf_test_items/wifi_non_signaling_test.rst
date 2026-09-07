@@ -291,6 +291,39 @@ This appendix is mainly used to explain the target output power of the chip's Wi
 
 
 
+.. only:: esp32s31
+
+    .. list-table:: ESP32-S31 Wi-Fi Target Transmit Power
+        :widths: 30 50
+
+        * - Rate
+          - ESP32-S31 Wi-Fi Target Power (dBm)
+        * - 11b 1M
+          - 21
+        * - 11b 11M
+          - 21
+        * - 11g 6M
+          - 20
+        * - 11g 54M
+          - 18
+        * - HT20-11n MCS0
+          - 20
+        * - HT20-11n MCS7
+          - 17
+        * - HE20-11ax MCS0
+          - 20
+        * - HE20-11ax MCS7
+          - 17
+        * - HE20-11ax MCS9
+          - 14
+        * - HT40-11n MCS0
+          - 19
+        * - HT40-11n MCS7
+          - 17
+
+
+
+
 .. only:: esp32c5
 
     .. list-table:: ESP32-C5 2.4G Wi-Fi Target TX Power

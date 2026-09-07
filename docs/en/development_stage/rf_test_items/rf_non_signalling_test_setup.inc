@@ -10,7 +10,7 @@ The RF non-signaling test firmware environment mainly includes a PC, tester, a U
     Test Environment Setup
 
 - **PC** is connected to the USB-to-UART board via USB and to the tester via an Ethernet cable. The PC needs to have the EspRFTestTool toolkit, tester control software, and the driver for the USB-to-UART board installed.
-- **Tester** is used to test the RF performance of the DUT in different modes. Typically, it is the WT-328/IQXel tester.
+- **Tester** is used to test the RF performance of the DUT in different modes. Typically, it is the WT-428/IQXel tester.
 - **USB-to-UART board** is used to communicate between the PC and the DUT.
 - **Device under test (DUT)** refers to a product designed based on the {IDF_TARGET_NAME} chip or module. It is connected to the USB-to-UART board via UART and to the tester via an RF connection cable. The DUT is usually placed inside a shield box.
 - **Shield Box** is used to isolate external RF interference and ensure the stability of the test environment.
@@ -37,9 +37,9 @@ Conduction Test
 Flash Firmware
 --------------
 
-{IDF_TARGET_RF_NON_SIGNALING_FIRMWARE:default="Contact Espressif for the latest firmware", esp32="|ESP32 RF Non-Signaling Test Firmware|", esp32c2="|ESP32-C2 RF Non-Signaling Test Firmware (26 MHz) or ESP32-C2 RF Non-Signaling Test Firmware (40 MHz)|", esp32c3="|ESP32-C3 RF Non-Signaling Test Firmware|", esp32c6="|ESP32-C6 RF Non-Signaling Test Firmware|", esp32s2="|ESP32-S2 RF Non-Signaling Test Firmware|", esp32s3="|ESP32-S3 RF Non-Signaling Test Firmware|", esp8266="|ESP8266 RF Non-Signaling Test Firmware (26 MHz) or ESP8266 RF Non-Signaling Test Firmware (40 MHz)|", esp32h2="|ESP32-H2 RF Non-Signaling Test Firmware|"}
+{IDF_TARGET_RF_NON_SIGNALING_FIRMWARE:default="The latest firmware obtained by contacting Espressif", esp32="|ESP32 RF Non-Signaling Test Firmware|", esp32c2="|ESP32-C2 RF Non-Signaling Test Firmware (26 MHz) or ESP32-C2 RF Non-Signaling Test Firmware (40 MHz)|", esp32c3="|ESP32-C3 RF Non-Signaling Test Firmware|", esp32c6="|ESP32-C6 RF Non-Signaling Test Firmware|", esp32s2="|ESP32-S2 RF Non-Signaling Test Firmware|", esp32s3="|ESP32-S3 RF Non-Signaling Test Firmware|", esp8266="|ESP8266 RF Non-Signaling Test Firmware (26 MHz) or ESP8266 RF Non-Signaling Test Firmware (40 MHz)|", esp32h2="|ESP32-H2 RF Non-Signaling Test Firmware|"}
 
-{IDF_TARGET_FLASH_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000", esp32c5="0x2000"}
+{IDF_TARGET_FLASH_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000", esp32c5="0x2000", esp32s31="0x2000", esp32h4="0x2000"}
 
 1. Open :ref:`esp-rf-test-tool`.
 

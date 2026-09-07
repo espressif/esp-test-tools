@@ -4,7 +4,7 @@ var DOCUMENTATION_VERSIONS = {
               },
     VERSIONS: [
         // latest
-        { name: "latest", has_targets: true, supported_targets: ["esp8266", "esp32", "esp32s2", "esp32s3", "esp32c3", "esp32c2", "esp32c6", "esp32h2", "esp32c5", "esp32c61", "esp32p4"] },
+        { name: "latest", has_targets: true, supported_targets: ["esp8266", "esp32", "esp32s2", "esp32s3", "esp32c3", "esp32c2", "esp32c6", "esp32h2", "esp32c5", "esp32c61", "esp32p4", "esp32s31", "esp32h21", "esp32h4"] },
     ],
     IDF_TARGETS: [
        { text: "ESP8266", value: "esp8266"},
@@ -18,5 +18,8 @@ var DOCUMENTATION_VERSIONS = {
        { text: "ESP32-C5", value: "esp32c5"},
        { text: "ESP32-C61", value: "esp32c61"},
        { text: "ESP32-P4", value: "esp32p4"},
+       { text: "ESP32-S31", value: "esp32s31"},
+       { text: "ESP32-H21", value: "esp32h21"},
+       { text: "ESP32-H4", value: "esp32h4"},
     ]
 };

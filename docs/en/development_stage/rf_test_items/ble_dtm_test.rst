@@ -1,4 +1,4 @@
-{IDF_TARGET_BT_BLE_OPTION: default="Bluetooth LE", esp32="Bluetooth and Bluetooth LE"}
+{IDF_TARGET_BT_BLE_OPTION:default="Bluetooth LE", esp32="Bluetooth and Bluetooth LE"}
 
 Bluetooth LE DTM Test
 =====================
@@ -161,7 +161,7 @@ This appendix provides the mapping of power levels and target power of {IDF_TARG
     * - 7
       - 9
 
-.. only:: esp32c2 or esp32c3 or esp32s3 or esp32h2
+.. only:: esp32c2 or esp32c3 or esp32s3 or esp32h2 or esp32h21 or esp32h4
 
     Bluetooth LE Transmit Power Level
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -224,6 +224,53 @@ This appendix provides the mapping of power levels and target power of {IDF_TARG
           - -15
         * - 2
           - -15
+        * - 3
+          - -15
+        * - 4
+          - -12
+        * - 5
+          - -9
+        * - 6
+          - -6
+        * - 7
+          - -3
+        * - 8
+          - 0
+        * - 9
+          - 3
+        * - 10
+          - 6
+        * - 11
+          - 9
+        * - 12
+          - 12
+        * - 13
+          - 15
+        * - 14
+          - 18
+        * - 15
+          - 20
+
+
+
+.. only:: esp32s31
+
+    Bluetooth LE Transmit Power Level
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+    The following table provides the mapping of power levels and target power of {IDF_TARGET_NAME} {IDF_TARGET_BT_BLE_OPTION} for RF debugging or testing.
+
+    .. list-table:: {IDF_TARGET_NAME} Bluetooth LE Transmit Power Levels
+        :widths: 40 60
+
+        * - Power Level
+          - Bluetooth LE Transmit Power (dBm)
+        * - 0
+          - -18
+        * - 1
+          - -18
+        * - 2
+          - -18
         * - 3
           - -15
         * - 4

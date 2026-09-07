@@ -57,6 +57,10 @@ trans_dict:
   802.15.4 Non-Signaling Test: 802.15.4 非信令测试
   Bluetooth: 蓝牙
   Bluetooth LE: 低功耗蓝牙
+  Classic Bluetooth: 经典蓝牙
+  Bluetooth Adaptivity Test: 蓝牙自适应测试
+  power spectral density: 功率谱密度
+  listen before talk: 发射前搜寻
   flash: 烧录
   Test Firmware (Single Country): 测试固件（单国）
   Test Firmware (Multiple Countries): 测试固件（多国）

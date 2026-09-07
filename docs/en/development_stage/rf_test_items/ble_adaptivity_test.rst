@@ -3,12 +3,12 @@ Bluetooth LE Adaptivity Test
 
 :link_to_translation:`zh_CN:[中文]`
 
-The Bluetooth LE Adaptivity Test ensures that the device operates using frequency hopping and the Power Spectral Density (PSD) of the Bluetooth LE signal exceeds 10 dBm/MHz, meeting specific parameter requirements to prevent interference with other wireless devices.
+The Bluetooth LE Adaptivity Test ensures that the device operates using frequency hopping and the power spectral density (PSD) of the Bluetooth LE signal exceeds 10 dBm/MHz, meeting specific parameter requirements to prevent interference with other wireless devices.
 
 .. note::
 
   - If the PSD of the Bluetooth LE signal transmitted by the device is less than 10 dBm/MHz, the interference mitigation techniques with the equivalent occupancy rate of no more than 10% can be applied. In this case, the Bluetooth LE Adaptivity Test is not required.
-  - If the PSD of the Bluetooth LE signal transmitted by the device exceeds 10 dBm/MHz, the Listen Before Talk (LBT) mechanism based on frequency hopping can be used to perform the Bluetooth LE Adaptivity Test.
+  - If the PSD of the Bluetooth LE signal transmitted by the device exceeds 10 dBm/MHz, the listen before talk (LBT) mechanism based on frequency hopping can be used to perform the Bluetooth LE Adaptivity Test.
 
 Set Up Test Environment
 -----------------------

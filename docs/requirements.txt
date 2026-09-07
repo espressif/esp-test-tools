@@ -1,4 +1,6 @@
-esp-docs>=1.7.1
+# Need >=2.1.5 for esp32h4 / esp32s31 CLI targets (2.0.x only has esp32h21).
+# CI image may ship an older esp-docs that still satisfies >=1.7.1 without upgrading.
+esp-docs>=2.1.5
 linuxdoc
 urllib3
 python-gitlab

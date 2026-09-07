@@ -140,10 +140,9 @@ PowerLimitTool 可用于配置 Wi-Fi 输出功率，生成单国和多国的 phy
 
   可使用以下几种方式来限制 Wi-Fi 功率，如多种方式共用，则取其功率的最小值：
 
-  1. 使用 API (``esp_wifi_set_max_tx_power``)，可限制最大输出功率；
+  1. 使用 API (``esp_wifi_set_max_tx_power``)，在调用 ``esp_wifi_start`` 启动之后调用该 API，以限制 Wi-Fi 最大输出功率。详细可参考 `API <https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/api-reference/network/esp_wifi.html#_CPPv425esp_wifi_set_max_tx_power6int8_t>`__；
   2. 在 Menuconfig 中配置 ``Max Wi-Fi TX Power``，与上述 API 功能相同，可限制最大输出功率；
-  3. 使用 ``Phy Init Bin`` 功能，在 ESP-IDF 中修改 phy_init_data.h 文件；
-  4. 使用 ``Phy Init Bin`` 功能，生成 phy_init_data.bin 文件，参考本文介绍。
+  3. 使用 ``Phy Init Bin`` 功能，生成 phy_init_data.bin 文件，参考本文介绍。
 
 在 EspRFTestTool 主界面下，点击 ``Tool``，选择下拉框中的 ``PowerLimitTool``，打开 PowerLimitTool 工具。
 
@@ -203,7 +202,7 @@ PowerLimitTool 可用于配置 Wi-Fi 输出功率，生成单国和多国的 phy
   8. **CE_3**：国家码中 CE 的功率配置，适用于欧洲；
   9. **NCC_4**：国家码中 NCC 的功率配置，适用于台湾地区；
   10. **KCC_5**：国家码中 KCC 的功率配置，适用于韩国；
-  11. **MIC_6**：国家码中 MIC 的功率配置，适用于日本；
+  11. **TELEC_6**：国家码中 TELEC（旧版名称为 MIC）的功率配置，适用于日本；
   12. **IC_7**：国家码中 IC 的功率配置，适用于加拿大；
 
 .. figure:: ../../../_static/rf_test_tool/powerlimit_generate.png
@@ -216,12 +215,12 @@ PowerLimitTool 可用于配置 Wi-Fi 输出功率，生成单国和多国的 phy
 
     1. 下拉选项 ``Certification Code`` 中包含单个认证和 ``Multiple Country`` 及 ``Custom``。
     2. 选择单认证会生成对应认证的单独 phy_init_bin 文件，文件包含除校验控制信息外共 128 字节。
-    3. 选择 ``Multiple Country`` 会生成包含 Default 和 SRRC、FCC、CE、NCC、KCC、MIC 与 IC 七国认证的 Combined phy_init_bin 文件，包含了 8*128 字节。
+    3. 选择 ``Multiple Country`` 会生成一个多国 phy_init_bin 文件，包含默认配置以及 SRRC、FCC、CE、NCC、KCC、TELEC、IC 七国认证配置，共 8*128 字节。
     4. 选择 ``Custom``，根据自定义选择生成单个或多国认证 phy_init_bin 文件。
 
 {IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_COPY:default="联系乐鑫获取最新固件", esp32="|ESP32 射频非信令测试固件|", esp32c2="|ESP32-C2 射频非信令测试固件 (26 MHz) or ESP32-C2 射频非信令测试固件 (40 MHz)|", esp32c3="|ESP32-C3 射频非信令测试固件|", esp32c6="|ESP32-C6 射频非信令测试固件|", esp32s2="|ESP32-S2 射频非信令测试固件|", esp32s3="|ESP32-S3 射频非信令测试固件|", esp8266="|ESP8266 射频非信令测试固件 (26 MHz) or ESP8266 射频非信令测试固件 (40 MHz)|", esp32h2="|ESP32-H2 射频非信令测试固件|"}
 
-{IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000"}
+{IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000", esp32s31="0x2000"}
 
 5. 使用非信令或信令测试验证 phy_init_bin 是否生效。以非信令测试为例，首先使用 `DownloadTool 工具`_ 将生成的 phy_init_bin 文件下载到待测产品。
 
@@ -369,6 +368,42 @@ PowerLimitTool 可用于配置 Wi-Fi 输出功率，生成单国和多国的 phy
           - 17.5
         * - HT40-11n MCS0
           - 18.5
+        * - HT40-11n MCS7
+          - 17
+
+
+.. only:: esp32s31
+
+    {IDF_TARGET_NAME} 平均输出功率典型值
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+    .. list-table::
+        :header-rows: 1
+        :widths: 20 20
+        :align: center
+
+        * - 传输速率
+          - 平均输出功率典型值 (dBm)
+        * - 11b 1M
+          - 21
+        * - 11b 11M
+          - 21
+        * - 11g 6M
+          - 20
+        * - 11g 54M
+          - 18
+        * - HT20-11n MCS0
+          - 20
+        * - HT20-11n MCS7
+          - 17
+        * - HE20-11ax MCS0
+          - 20
+        * - HE20-11ax MCS7
+          - 18
+        * - HE20-11ax MCS9
+          - 14
+        * - HT40-11n MCS0
+          - 19
         * - HT40-11n MCS7
           - 17
 

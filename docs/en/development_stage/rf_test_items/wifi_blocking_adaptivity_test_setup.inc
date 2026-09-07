@@ -20,7 +20,7 @@ Flash Firmware
 
 {IDF_TARGET_WIFI_BLOCKING_ADAPTIVITY_FIRMWARE:default="Contact Espressif for the latest firmware", esp32="|ESP32 Wi-Fi Adaptivity Test/Blocking Test Firmware|", esp32c2="|ESP32-C2 Wi-Fi Adaptivity Test/Blocking Test Firmware (26 MHz) or ESP32-C2 Wi-Fi Adaptivity Test/Blocking Test Firmware (40 MHz)|", esp32c3="|ESP32-C3 Wi-Fi Adaptivity Test/Blocking Test Firmware|", esp32c6="|ESP32-C6 Wi-Fi Adaptivity Test/Blocking Test Firmware|", esp32s2="|ESP32-S2 Wi-Fi Adaptivity Test/Blocking Test Firmware|", esp32s3="|ESP32-S3 Wi-Fi Adaptivity Test/Blocking Test Firmware|", esp8266="|ES8266 Wi-Fi Adaptivity Test/Blocking Test Firmware|"}
 
-{IDF_TARGET_FLASH_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000", esp32c5="0x2000"}
+{IDF_TARGET_FLASH_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000", esp32c5="0x2000", esp32s31="0x2000"}
 
 1. Open :ref:`download-tool`.
 

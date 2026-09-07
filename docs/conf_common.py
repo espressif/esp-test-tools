@@ -1,7 +1,7 @@
 from esp_docs.conf_docs import *  # noqa: F403,F401
 
 languages = ['en', 'zh_CN']
-idf_targets = ['esp8266', 'esp32', 'esp32c2', 'esp32c3', 'esp32c6', 'esp32s2', 'esp32s3', 'esp32h2', 'esp32c5','esp32c61', 'esp32p4']
+idf_targets = ['esp8266', 'esp32', 'esp32c2', 'esp32c3', 'esp32c6', 'esp32s2', 'esp32s3', 'esp32h2', 'esp32c5', 'esp32c61', 'esp32p4', 'esp32s31', 'esp32h21', 'esp32h4']
 
 BLE_ADA_DOCS = ['development_stage/rf_test_items/ble_adaptivity_test.rst']
 
@@ -62,6 +62,12 @@ ESP32H2_DOCS = BLE_ADA_DOCS + BT_DOCS + ZIGBEE_DOCS + MATTER_DOCS + DOWNLOAD_DOC
 ESP32C5_DOCS = WIFI_DOCS + BLE_ADA_DOCS + BT_DOCS + ZIGBEE_DOCS + WFA_DOCS + MATTER_DOCS + PRODUCT_DOCS + DOWNLOAD_DOCS + COMMON_DOCS
 ESP32C61_DOCS = WIFI_DOCS + BLE_ADA_DOCS + BT_DOCS + WFA_DOCS + MATTER_DOCS + PRODUCT_DOCS + DOWNLOAD_DOCS + COMMON_DOCS
 ESP32P4_DOCS = DOWNLOAD_DOCS
+ESP32S31_DOCS = (
+    ['development_stage/rf_test_items/bt_adaptivity_test.rst']
+    + WIFI_DOCS + BLE_ADA_DOCS + BT_DOCS + ZIGBEE_DOCS + WFA_DOCS + MATTER_DOCS + PRODUCT_DOCS + DOWNLOAD_DOCS + COMMON_DOCS
+    )
+ESP32H21_DOCS = BLE_ADA_DOCS + BT_DOCS + ZIGBEE_DOCS + MATTER_DOCS + DOWNLOAD_DOCS + COMMON_DOCS
+ESP32H4_DOCS = BLE_ADA_DOCS + BT_DOCS + ZIGBEE_DOCS + MATTER_DOCS + DOWNLOAD_DOCS + COMMON_DOCS
 
 conditional_include_dict = {'esp8266':ESP8266_DOCS,
                             'esp32':ESP32_DOCS,
@@ -74,6 +80,9 @@ conditional_include_dict = {'esp8266':ESP8266_DOCS,
                             'esp32c5':ESP32C5_DOCS,
                             'esp32c61':ESP32C61_DOCS,
                             'esp32p4':ESP32P4_DOCS,
+                            'esp32s31':ESP32S31_DOCS,
+                            'esp32h21':ESP32H21_DOCS,
+                            'esp32h4':ESP32H4_DOCS,
                             }
 
 # for target in conditional_include_dict:

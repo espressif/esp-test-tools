@@ -140,10 +140,9 @@ PowerLimitTool generates single-country and multi-country phy_init_bin files by 
 
   The following methods can be used to limit Wi-Fi power. If multiple methods are used together, the minimum power value will be taken:
 
-  1. Use the API (``esp_wifi_set_max_tx_power``) to limit the maximum output power.
+  1. Use the API (``esp_wifi_set_max_tx_power``) after calling ``esp_wifi_start`` to limit the maximum Wi-Fi output power. For details, refer to `API <https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_wifi.html#_CPPv425esp_wifi_set_max_tx_power6int8_t>`__;
   2. Configure ``Max Wi-Fi TX Power`` in Menuconfig, which serves the same function as the API mentioned above and can limit the maximum output power.
-  3. Use the ``Phy Init Bin`` function to modify the phy_init_data.h file in ESP-IDF.
-  4. Use the ``Phy Init Bin`` function to generate the phy_init_data.bin file by referring to the introduction in this document.
+  3. Use the ``Phy Init Bin`` feature to generate the phy_init_data.bin file. For details, refer to this document.
 
 Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLimitTool`` from the dropdown box to open PowerLimitTool.
 
@@ -203,7 +202,7 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
   8. **CE_3**: Power configuration of the "CE" country code, applicable to Europe.
   9. **NCC_4**: Power configuration of the "NCC" country code, applicable to Taiwan.
   10. **KCC_5**: Power configuration of the "KCC" country code, applicable to South Korea.
-  11. **MIC_6**: Power configuration of the "MIC" country code, applicable to Japan.
+  11. **TELEC_6**: Power configuration of the "TELEC" (formerly known as "MIC") country code, applicable to Japan.
   12. **IC_7**: Power configuration of the "IC" country code, applicable to Canada.
 
 .. figure:: ../../../_static/rf_test_tool/powerlimit_generate.png
@@ -216,12 +215,12 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
     1. The dropdown list of `Certification Code` includes options for a single certification, ``Multiple Country``, and ``Custom``.
     2. Selecting a single certification will generate a single phy_init_bin file for that certification, which contains a total of 128 bytes except the verification control information.
-    3. Selecting ``Multiple Country`` will generate Combined phy_init_bin files, including a Default bing file and seven others for SRRC, FCC, CE, NCC, KCC, MIC, and IC. The combined files contain 8*128 bytes.
+    3. Selecting ``Multiple Country`` will generate a multiple-country phy_init_bin file that contains the default configuration and seven others for SRRC, FCC, CE, NCC, KCC, TELEC, and IC. The file contains 8*128 bytes.
     4. Selecting `Custom` will generate a single or multiple certification bin files based on your choice.
 
 {IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_COPY:default="Contact Espressif for the latest firmware", esp32="|ESP32 RF Non-Signaling Test Firmware|", esp32c2="|ESP32-C2 RF Non-Signaling Test Firmware (26 MHz) or ESP32-C2 RF Non-Signaling Test Firmware (40 MHz)|", esp32c3="|ESP32-C3 RF Non-Signaling Test Firmware|", esp32c6="|ESP32-C6 RF Non-Signaling Test Firmware|", esp32s2="|ESP32-S2 RF Non-Signaling Test Firmware|", esp32s3="|ESP32-S3 RF Non-Signaling Test Firmware|", esp8266="|ESP8266 RF Non-Signaling Test Firmware (26 MHz) or ESP8266 RF Non-Signaling Test Firmware (40 MHz)|", esp32h2="|ESP32-H2 RF Non-Signaling Test Firmware|"}
 
-{IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000"}
+{IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_ADDRESS:default="0x0", esp32="0x1000", esp32s2="0x1000", esp32s31="0x2000"}
 
 5. Verify whether phy_init_bin is effective using Non-Signaling or Signaling Test. Taking Non-Signaling Test as an example, first use the `DownloadTool`_ to download the generated phy_init_bin file to the testing product.
 
@@ -369,6 +368,42 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
           - 17.5
         * - HT40-11n MCS0
           - 18.5
+        * - HT40-11n MCS7
+          - 17
+
+
+.. only:: esp32s31
+
+    Typical Average Output Power of {IDF_TARGET_NAME}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+    .. list-table::
+        :header-rows: 1
+        :widths: 20 20
+        :align: center
+
+        * - Data Rate
+          - Typical Average Output Power (dBm)
+        * - 11b 1M
+          - 21
+        * - 11b 11M
+          - 21
+        * - 11g 6M
+          - 20
+        * - 11g 54M
+          - 18
+        * - HT20-11n MCS0
+          - 20
+        * - HT20-11n MCS7
+          - 17
+        * - HE20-11ax MCS0
+          - 20
+        * - HE20-11ax MCS7
+          - 18
+        * - HE20-11ax MCS9
+          - 14
+        * - HT40-11n MCS0
+          - 19
         * - HT40-11n MCS7
           - 17
 

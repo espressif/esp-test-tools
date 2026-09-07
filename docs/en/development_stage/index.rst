@@ -3,7 +3,7 @@ Development Stage
 
 :link_to_translation:`zh_CN:[中文]`
 
-{IDF_TARGET_BT_BLE_OPTION: default="Bluetooth LE", esp32="Bluetooth and Bluetooth LE"}
+{IDF_TARGET_BT_BLE_OPTION:default="Bluetooth LE", esp32="Bluetooth and Bluetooth LE"}
 
 To ensure your product meets requirements for related `RF Certifications`_, this repository provides the testing tools and guidelines to facilitate RF testing, ensuring compliance with global standards and industry certifications.
 
@@ -15,18 +15,18 @@ RF Test Tool
 RF Test Items
 =============
 
-.. only:: not esp32h2
+.. only:: not esp32h2 and not esp32h21 and not esp32h4
 
    Wi-Fi Test
    ----------
 
    - :doc:`Wi-Fi Non-Signaling Test <rf_test_items/wifi_non_signaling_test>` also known as fixed frequency test, directly controls the device to transmit specific signals without establishing a data connection. It evaluates key RF performance metrics, such as transmit power, spectrum quality, and error rate, ensuring wireless communication quality in various scenarios.
 
-.. only:: not esp32h2 and not esp8266
+.. only:: not esp32h2 and not esp32h21 and not esp32h4 and not esp8266
 
    - :doc:`Wi-Fi Signaling Test </development_stage/rf_test_items/wifi_signaling_test>` assesses and verifies the Wi-Fi signaling functions of wireless network devices, focusing on stable and reliable communication across different operating scenarios. It evaluates the Over-The-Air (OTA) performance, including Total Radiated Power (TRP) and Total Isotropic Sensitivity (TIS).
 
-.. only:: not esp32h2
+.. only:: not esp32h2 and not esp32h21 and not esp32h4
 
    - :doc:`Wi-Fi Adaptivity Test </development_stage/rf_test_items/wifi_adaptivity_test>` simulates various network conditions and loads to access device's real-time adjustments in transmission rate, channel selection, and power levels, optimizing overall network performance and stability.
 
@@ -47,9 +47,9 @@ RF Test Items
 
 .. only:: not esp8266 and not esp32 and not esp32s2
 
-   - :doc:`Bluetooth LE Adaptivity Test </development_stage/rf_test_items/ble_adaptivity_test>` ensures the device meets performance criteria during frequency hopping, particularly when the Power Spectral Density (PSD) of the Bluetooth LE signal exceeds 10 dBm/MHz, avoiding interference with other wireless devices.
+   - :doc:`Bluetooth LE Adaptivity Test </development_stage/rf_test_items/ble_adaptivity_test>` ensures the device meets performance criteria during frequency hopping, particularly when the power spectral density (PSD) of the Bluetooth LE signal exceeds 10 dBm/MHz, avoiding interference with other wireless devices.
 
-.. only:: esp32c6 or esp32h2
+.. only:: esp32c6 or esp32c5 or esp32s31 or esp32h2 or esp32h21 or esp32h4
 
    802.15.4 Test
    -------------
@@ -117,7 +117,7 @@ Test items for each certification are listed in the following table.
         - --
         - --
 
-.. only:: not esp8266 and not esp32 and not esp32s2 and not esp32c6 and not esp32h2
+.. only:: not esp8266 and not esp32 and not esp32s2 and not esp32c6 and not esp32s31 and not esp32h2 and not esp32h21 and not esp32h4
 
    .. list-table:: Test Items for RF Certifications
       :header-rows: 1
@@ -155,7 +155,7 @@ Test items for each certification are listed in the following table.
         - --
         - --
 
-.. only:: esp32c6
+.. only:: esp32c6 or esp32s31
 
    .. list-table:: Test Items for RF Certifications
       :header-rows: 1
@@ -197,7 +197,7 @@ Test items for each certification are listed in the following table.
         - Y
         - Y
 
-.. only:: esp32h2
+.. only:: esp32h2 or esp32h21 or esp32h4
 
    .. list-table:: Test Items for RF Certifications
       :header-rows: 1
@@ -227,13 +227,13 @@ Test items for each certification are listed in the following table.
         - Y
         - Y
 
-.. only:: not esp32h2 and not esp8266
+.. only:: not esp32h2 and not esp32h21 and not esp32h4 and not esp8266
 
    .. note::
 
       :doc:`Wi-Fi Signaling Test </development_stage/rf_test_items/wifi_signaling_test>` is not typically required for standard RF certifications; it is primarily used to evaluate the OTA performance of devices.
 
-.. only:: esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3
+.. only:: esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3 or esp32s31
 
    WFA Certification and Testing Guideline
    =======================================

@@ -36,7 +36,7 @@ ESP 测试工具与指南
    :not esp32p4: RF 测试指南 <development_stage/rf_test_guide/rf_test_guide>
    :not esp32p4: RF 测试项目 <development_stage/rf_test_items/index>
    :not esp32p4: RF 测试认证 <development_stage/rf_test_certification/index>
-   :esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3: WFA 认证与测试指南 <development_stage/wfa_certification_test/wfa_certification_test>
+   :esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3 or esp32s31: WFA 认证与测试指南 <development_stage/wfa_certification_test/wfa_certification_test>
 
 .. toctree::
    :hidden:
@@ -44,9 +44,9 @@ ESP 测试工具与指南
 
    :not esp32p4: 简介 <production_stage/index>
    Flash 下载工具 <production_stage/tools/flash_download_tool>
-   :not esp32h2 and not esp32p4: 乐鑫产测指南 <production_stage/tools/esp_production_testing_guide>
+   :not esp32h2 and not esp32h21 and not esp32h4 and not esp32p4: 乐鑫产测指南 <production_stage/tools/esp_production_testing_guide>
    :not esp32p4: 模组治具制作规范 <production_stage/instructions/test_fixture_mfg_inst>
-   :esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3 or esp32h2: Matter QR 二维码生成工具 <production_stage/tools/matter_qr_code_generator>
+   :esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61 or esp32s3 or esp32s31 or esp32h2 or esp32h21 or esp32h4: Matter QR 二维码生成工具 <production_stage/tools/matter_qr_code_generator>
 
 .. toctree::
    :hidden:
