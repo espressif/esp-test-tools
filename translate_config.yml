@@ -1,3 +1,5 @@
+llm_name: gpt-5.6-sol
+
 specified_files:
 # development_stage
   - docs/zh_CN/development_stage
