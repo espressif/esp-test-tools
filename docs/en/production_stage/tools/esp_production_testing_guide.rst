@@ -96,7 +96,7 @@ Production Testing Process
           - GPIO0 connected to low level
           - GPIO0 connected to high level
 
-.. only:: esp32c2 or esp32c3 or esp32c6
+.. only:: esp32c2 or esp32c3 or esp32c6 or esp32c61
 
     .. list-table::
         :header-rows: 1
@@ -110,13 +110,27 @@ Production Testing Process
           - GPIO8 connected to high level and GPIO9 connected to low level
           - GPIO9 connected to high level
 
+.. only:: esp32c5
+
+    .. list-table::
+        :header-rows: 1
+        :widths: 2 2 2
+        :align: center
+
+        * - Test Points
+          - Download Mode
+          - Flash Operation Mode
+        * - V33, GND, RXD, TXD, EN, GPIO27, GPIO28
+          - GPIO27 connected to high level and GPIO28 connected to low level
+          - GPIO28 connected to high level
+
 .. note::
 
     .. list::
 
         - Download mode: for downloading bin files and is the main mode used for production testing.
         - Flash operation mode: for checking the log info.
-        :esp32c2 or esp32c3 or esp32c6: - The above table is also applicable to ESP8684/ESP8585.
+        :esp32c2 or esp32c3 or esp32c6: - The above table is also applicable to ESP8684/ESP8685.
 
 2. Connect the DUT to the serial port board by using the test fixture, and enter the DUT into the download mode via the production testing tool. If your serial port board does not support flow control, connect the corresponding GPIO(s) to low level directly, so DUT enters the download mode after powering up automatically.
 
@@ -185,7 +199,7 @@ Signal Board
 
 The signal board can be used a standard device to interact with the DUT during the production testing.
 
-.. only:: esp32 or esp32s2 or esp32s3 or esp32c2 or esp32c3 or esp32c6
+.. only:: esp32 or esp32s2 or esp32s3 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     .. list-table:: Signal Boards
         :header-rows: 1
@@ -229,7 +243,7 @@ For the purchase of Espressif signal board, please `contact us <https://www.espr
 
         - Only one signal board should be used within the same network coverage. Otherwise, signal interference will occur.
         - If more than one signal board are used for mass testing, please conduct in a shielded room or with a shielded box.
-        :esp32 or esp32s2 or esp32s3 or esp32c2 or esp32c3 or esp32c6: - The above table is also applicable to ESP8684/ESP8585.
+        :esp32 or esp32s2 or esp32s3 or esp32c2 or esp32c3 or esp32c6: - The above table is also applicable to ESP8684/ESP8685.
 
 Scheme Comparison
 ^^^^^^^^^^^^^^^^^^^
@@ -286,7 +300,7 @@ Testing Package
 
 The production testing package has the following key components:
 
-.. only:: esp32c2 or esp32c3 or esp32c6
+.. only:: esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     .. flat-table:: Production Testing Package
         :header-rows: 1
@@ -354,7 +368,7 @@ Test Step
 
 Please connect your DUT to the production testing base board as shown in the following figures, depending on the product series (ESP32-C/ESP32/ESP32-S/ESP8266) your DUT belongs to; then, connect the serial port board, signal board and your PC together; then, open the production testing software tool on your PC.
 
-.. only:: esp32c2 or esp32c3 or esp32c6
+.. only:: esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     .. figure:: ../../../_static/production_testing_guide/esp32c3_wroom_02_wiring.jpg
         :align: center
@@ -378,7 +392,7 @@ Please connect your DUT to the production testing base board as shown in the fol
 
 .. list::
 
-    1. The DUT communicates with the signal board at a rate of around 1 to 2 M. Configure the DUT to download mode and power up the serial port board.
+    1. Keep the DUT about 1 to 2 m away from the signal board. Configure the DUT to download mode and power up the serial port board.
 
     .. figure:: ../../../_static/production_testing_guide/quick_start_on_testing_diagram.png
         :align: center
@@ -636,14 +650,14 @@ To make sure both high and low levels of all the pins can be tested. Once config
 
 For example, if n is configured to 1, then the test will run with n = 1 for the first time, and then run again with n = 0 for the second time.
 
-.. only:: esp8266 or esp32 or esp32c2 or esp32c3 or esp32c6
+.. only:: esp8266 or esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     Test Configuration
     ^^^^^^^^^^^^^^^^^^^^^^
 
-    .. only:: esp32c2 or esp32c3 or esp32c6
+    .. only:: esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
-        Please see the following list to configure the GPIO conductivity test for ESP32-C3-WROOM-02 module.
+        The GPIO conductivity test configuration below uses the Espressif ESP32-C3-WROOM-02 module as an example. If the DUT uses different pins, update the pin wiring and the host configuration to match the actual pins.
 
         **Pin wiring:**
 
@@ -662,7 +676,7 @@ For example, if n is configured to 1, then the test will run with n = 1 for the 
             :align: center
             :scale: 70%
 
-            ESP32-C Series Test Option
+            Example GPIO Conductivity Test Option for ESP32-C3-WROOM-02
 
     .. only:: esp32
 
@@ -710,7 +724,7 @@ For example, if n is configured to 1, then the test will run with n = 1 for the 
 
             ESP8266 Series Test Option
 
-    .. only:: esp32 or esp32c2 or esp32c3 or esp32c6
+    .. only:: esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
         Serial Command
         ^^^^^^^^^^^^^^^^^^^^^^

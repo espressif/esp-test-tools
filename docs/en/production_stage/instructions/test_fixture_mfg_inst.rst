@@ -141,7 +141,7 @@ To facilitate the identification of the fixtures, it is required that the logo b
     * -
         * ESP32-WROOM-32U
         * ESP32-WROOM-32UC
-      - PESP32-WROOM-32U-V3\ :sup:`*`
+      - ESP32-WROOM-32U-V3\ :sup:`*`
     * -
         * ESP32-WROVER (PCB)
         * ESP32-WROVER-B (PCB)

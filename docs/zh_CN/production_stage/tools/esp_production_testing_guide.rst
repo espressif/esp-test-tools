@@ -96,7 +96,7 @@ RF 综测仪测试方案
           - GPIO0 接低电平
           - GPIO0 接高电平
 
-.. only:: esp32c2 or esp32c3 or esp32c6
+.. only:: esp32c2 or esp32c3 or esp32c6 or esp32c61
 
     .. list-table::
         :header-rows: 1
@@ -109,6 +109,20 @@ RF 综测仪测试方案
         * - V33, GND, RXD, TXD, EN, GPIO8, GPIO9
           - GPIO8 接高电平，GPIO9 接低电平
           - GPIO9 接高电平
+
+.. only:: esp32c5
+
+    .. list-table::
+        :header-rows: 1
+        :widths: 2 2 2
+        :align: center
+
+        * - 需要引出的测试点
+          - 下载模式
+          - flash 运行模式
+        * - V33, GND, RXD, TXD, EN, GPIO27, GPIO28
+          - GPIO27 接高电平，GPIO28 接低电平
+          - GPIO28 接高电平
 
 .. note::
 
@@ -185,7 +199,7 @@ Wi-Fi 模组产品的产测需要间接将模组管脚引出，并连接到产�
 
 信号板在产测过程中作为标准设备，与待测设备进行交互。
 
-.. only:: esp32 or esp32s2 or esp32s3 or esp32c2 or esp32c3 or esp32c6
+.. only:: esp32 or esp32s2 or esp32s3 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     .. list-table:: 信号板类型
         :header-rows: 1
@@ -286,7 +300,7 @@ Wi-Fi 模组产品的产测需要间接将模组管脚引出，并连接到产�
 
 乐鑫产测配件包的主要组成部分，请见下表。
 
-.. only:: esp32c2 or esp32c3 or esp32c6
+.. only:: esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     .. flat-table::  产测配件包
         :header-rows: 1
@@ -354,7 +368,7 @@ Wi-Fi 模组产品的产测需要间接将模组管脚引出，并连接到产�
 
 请首先根据 DUT 所属的芯片平台（ESP32-C/ESP32/ESP32-S/ESP8266），按照下图的方式将 DUT 接在产测底板上；然后连接串口底板、信号板和 PC；PC 端开启产测工具。
 
-.. only:: esp32c2 or esp32c3 or esp32c6
+.. only:: esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     .. figure:: ../../../_static/production_testing_guide/esp32c3_wroom_02_wiring.jpg
         :align: center
@@ -629,21 +643,21 @@ Flash 功能测试
 #. GPIOx 表示输入 pin 脚，GPIOy 表示输出 pin 脚；
 #. n 可以配置为 0 或 1，0 代表低电平、1 代表高电平。
 
-为了保证高低电平都能测试到，每次配置后，CPIO 导通测试均自动进行两次：
+为了保证高低电平都能测试到，每次配置后，GPIO 导通测试均自动进行两次：
 
 #. 第一次测试采用配置的 n；
 #. 第二次测试采用 n 取反。
 
 举例，如果 n 配置为 1，则将首先按照 n = 1 进行测试，然后再按照 n = 0 进行测试。
 
-.. only:: esp8266 or esp32 or esp32c2 or esp32c3 or esp32c6
+.. only:: esp8266 or esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
     测试配置
     ^^^^^^^^^^^^^
 
-    .. only:: esp32c2 or esp32c3 or esp32c6
+    .. only:: esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
-        乐鑫 ESP32-C3-WROOM-02 模组的 GPIO 导通测试，具体配置如下。
+        以下以乐鑫 ESP32-C3-WROOM-02 模组为例，说明 GPIO 导通测试的配置。待测产品的管脚不同时，请按实际管脚修改接线方式和上位机命令。
 
         **接线方式：**
 
@@ -662,7 +676,7 @@ Flash 功能测试
             :align: center
             :scale: 70%
 
-            ESP32-C 系列测试配置
+            ESP32-C3-WROOM-02 GPIO 导通测试配置示例
 
     .. only:: esp32
 
@@ -710,7 +724,7 @@ Flash 功能测试
 
             ESP8266 系列测试配置
 
-    .. only:: esp32 or esp32c2 or esp32c3 or esp32c6
+    .. only:: esp32 or esp32c2 or esp32c3 or esp32c5 or esp32c6 or esp32c61
 
         串口命令说明
         ^^^^^^^^^^^^^^^^^
