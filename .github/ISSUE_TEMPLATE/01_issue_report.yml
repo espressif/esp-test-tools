@@ -16,8 +16,12 @@ body:
         - ESP32-C6 Test Tools and Guidelines
         - ESP32-C61 Test Tools and Guidelines
         - ESP32-H2 Test Tools and Guidelines
+        - ESP32-H21 Test Tools and Guidelines
+        - ESP32-H4 Test Tools and Guidelines
+        - ESP32-P4 Test Tools and Guidelines
         - ESP32-S2 Test Tools and Guidelines
         - ESP32-S3 Test Tools and Guidelines
+        - ESP32-S31 Test Tools and Guidelines
     validations:
       required: true
   - type: dropdown

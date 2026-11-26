@@ -522,8 +522,8 @@ documents:
 # 21. ESP32-S31 Test Tools and Guidelines
 #######################################################
     - document_name: ESP32-S31 Test Tools and Guidelines
-      doc_id:
-      translation_docid:
+      doc_id: 11631
+      translation_docid: 11637
       product_name:
         - ESP32-S31 SoC Series
         - ESP32-S31 Module Series
@@ -545,8 +545,8 @@ documents:
 # 22. ESP32-S31 测试工具与指南
 #######################################################
     - document_name: ESP32-S31 测试工具与指南
-      doc_id:
-      translation_docid:
+      doc_id: 11637
+      translation_docid: 11631
       product_name:
         - ESP32-S31 SoC Series
         - ESP32-S31 Module Series
@@ -568,8 +568,8 @@ documents:
 # 23. ESP32-H21 Test Tools and Guidelines
 #######################################################
     - document_name: ESP32-H21 Test Tools and Guidelines
-      doc_id:
-      translation_docid:
+      doc_id: 11593
+      translation_docid: 11591
       product_name:
         - ESP32-H21 SoC Series
         - ESP32-H21 Module Series
@@ -591,8 +591,8 @@ documents:
 # 24. ESP32-H21 测试工具与指南
 #######################################################
     - document_name: ESP32-H21 测试工具与指南
-      doc_id:
-      translation_docid:
+      doc_id: 11591
+      translation_docid: 11593
       product_name:
         - ESP32-H21 SoC Series
         - ESP32-H21 Module Series
@@ -614,8 +614,8 @@ documents:
 # 25. ESP32-H4 Test Tools and Guidelines
 #######################################################
     - document_name: ESP32-H4 Test Tools and Guidelines
-      doc_id:
-      translation_docid:
+      doc_id: 11589
+      translation_docid: 11587
       product_name:
         - ESP32-H4 SoC Series
         - ESP32-H4 Module Series
@@ -637,8 +637,8 @@ documents:
 # 26. ESP32-H4 测试工具与指南
 #######################################################
     - document_name: ESP32-H4 测试工具与指南
-      doc_id:
-      translation_docid:
+      doc_id: 11587
+      translation_docid: 11589
       product_name:
         - ESP32-H4 SoC Series
         - ESP32-H4 Module Series
