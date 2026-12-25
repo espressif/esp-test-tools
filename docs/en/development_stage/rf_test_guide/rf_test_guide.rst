@@ -3,15 +3,15 @@ EspRFTestTool Toolkit
 
 :link_to_translation:`zh_CN:[中文]`
 
-The **EspRFTestTool toolkit** is an RF test tool provided by Espressif. It contains EspRFTestTool, DownloadTool, and PowerLimitTool.
+The **EspRFTestTool toolkit** is a set of RF test tools from Espressif. It contains EspRFTestTool, DownloadTool, and PowerLimitTool.
 
-- `EspRFTestTool`_: Used to perform RF tests
-- `DownloadTool`_: Used to download the firmware required for RF tests
-- `PowerLimitTool`_: Used to generate customized phy_init_data firmware
+- `EspRFTestTool`_: runs RF tests.
+- `DownloadTool`_: downloads the firmware required for RF tests.
+- `PowerLimitTool`_: generates custom phy_init_data firmware.
 
-**Download Link**: :download:`EspRFTestTool Package <https://dl.espressif.com/RF/EspRFTestTool_v5.2_Manual.zip>`
+**Download Link**: :download:`EspRFTestTool toolkit <https://dl.espressif.com/RF/EspRFTestTool_v5.2_Manual.zip>`
 
-The zip file not only includes the EspRFTestTool toolkit but also contains all the necessary firmware for :doc:`RF Test Items <../rf_test_items/index>`, allowing users familiar with the testing process to directly use the firmware for testing.
+The zip file contains the EspRFTestTool toolkit and all the firmware needed for :doc:`RF Test Items <../rf_test_items/index>`. Users who already know the test process can flash this firmware directly.
 
 .. note::
 
@@ -22,7 +22,7 @@ The zip file not only includes the EspRFTestTool toolkit but also contains all t
 EspRFTestTool
 ---------------------------------
 
-The main interface of the EspRFTestTool toolkit is the EspRFTestTool, which includes the ``COM Port Configuration`` area, the ``Download Configuration`` area, the ``RF Test Configuration`` area, and the ``Log`` window.
+The EspRFTestTool is the main interface of the toolkit. The interface contains the ``COM Port Configuration`` area, the ``Download Configuration`` area, the ``RF Test Configuration`` area, and the ``Log`` panel.
 
 .. figure:: ../../../_static/rf_test_tool/esprftesttool_tool.png
     :align: center
@@ -39,13 +39,13 @@ COM Port Configuration Area
 
     EspRFTestTool COM Port Configuration Area
 
-- **ChipType**: Select the chip;
-- **COM**: Select the serial port number;
-- **BaudRate**: Select the baud rate;
-- **Open**: Open the serial port;
-- **Close**: Close the serial port.
+- **ChipType**: selects the chip.
+- **COM**: selects the serial port number.
+- **BaudRate**: selects the baud rate.
+- **Open**: opens the serial port.
+- **Close**: closes the serial port.
 
-After configuring the serial port, you can perform quick flashing and RF tests.
+After you configure the serial port, you can flash firmware and run RF tests.
 
 Download Configuration Area
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -56,14 +56,14 @@ Download Configuration Area
 
     EspRFTestTool Download Configuration Area
 
-Generally, the `DownloadTool`_ is used to download the firmware required for RF tests. However, for some simple firmware, such as non-signaling test firmware and adaptivity test firmware, EspRFTestTool can be used for quick flashing.
+Use the `DownloadTool`_ to download the firmware required for RF tests. For simple firmware, such as non-signaling test firmware and adaptivity test firmware, you can flash it with EspRFTestTool directly.
 
-- Pull down the Boot pin and re-power the chip to enter download mode;
-- By default, flashing is conducted through ``UART``;
-- Select ``flash`` to download to the flash;
-- Click ``Select Bin`` to select the bin file to be flashed;
-- Click ``Load Bin`` to start flashing;
-- After flashing is completed, pull up the Boot pin and re-power the chip to enter operation mode.
+- Pull down the Boot pin and re-power the chip to enter download mode.
+- By default, flashing is conducted through ``UART``.
+- Select ``flash`` to download to flash.
+- Click ``Select Bin`` and select the bin file to flash.
+- Click ``Load Bin`` to start flashing.
+- When flashing is completed, pull up the Boot pin and re-power the chip to enter operation mode.
 
 RF Test Configuration Area
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -74,27 +74,27 @@ RF Test Configuration Area
 
     EspRFTestTool RF Test Configuration Area
 
-After flashing the firmware, you can perform the corresponding RF tests:
+After you flash the firmware, run the matching RF test:
 
-- **Wi-Fi Test**: Used for Wi-Fi Non-Signaling Test;
-- **BT Test**: Used for Bluetooth and Bluetooth LE Non-Signaling Test;
-- **Wi-Fi Adaptivity**: Used for Wi-Fi Adaptivity Test;
-- **Zigbee Test**: Used for 802.15.4 Non-Signaling Test;
-- **Manual**: Used to enter serial port commands.
+- **Wi-Fi Test**: Wi-Fi Non-Signaling Test
+- **BT Test**: Bluetooth and Bluetooth LE Non-Signaling Test
+- **Wi-Fi Adaptivity**: Wi-Fi Adaptivity Test
+- **Zigbee Test**: 802.15.4 Non-Signaling Test
+- **Manual**: serial port command input
 
-For specific parameter configuration, please refer to the corresponding RF test document.
+For parameter settings, please refer to the corresponding RF test document.
 
-Log Window
+Log Panel
 ^^^^^^^^^^
 
-The Log window is used to display the status of the tool. To view the log printed via the chip serial port, please use a general serial port assistant, such as `SerialPortUtility <http://alithon.com/downloads>`__.
+The Log panel displays the tool status. To view the log printed over the chip serial port, use a general serial port assistant such as `SerialPortUtility <http://alithon.com/downloads>`__.
 
 .. _download-tool:
 
 DownloadTool
 ---------------------------------
 
-Click ``Tool`` in the toolbar and select ``DownloadTool`` to enter the DownloadTool interface.
+Click ``Tool`` in the toolbar and select ``DownloadTool`` to open the DownloadTool interface.
 
 .. figure:: ../../../_static/rf_test_tool/downloadtool_main.png
     :align: center
@@ -102,13 +102,13 @@ Click ``Tool`` in the toolbar and select ``DownloadTool`` to enter the DownloadT
 
     Entry to DownloadTool
 
-Follow the steps below to flash the firmware:
+To flash the firmware:
 
-- Set the ``Chip Type``, ``COM Port``, and ``Baud Rate``. Then, click ``Open`` to open the serial port;
-- Select ``flash`` to download to the flash;
-- Select the firmware and flash it to the specified address;
-- Check whether the chip has entered download mode. If yes, click ``Start Load`` to start flashing. After flashing is completed, the ``SUCC`` sign shows up;
-- After flashing is completed, click ``Close`` to close the serial port.
+- Set ``Chip Type``, ``COM Port``, and ``Baud Rate``, then click ``Open`` to open the serial port.
+- Select ``flash`` to download to flash.
+- Select the firmware and flash it to the specified address.
+- Check that the chip has entered download mode, then click ``Start Load`` to start flashing. When flashing is completed, ``SUCC`` is displayed.
+- When flashing is completed, click ``Close`` to close the serial port.
 
 .. figure:: ../../../_static/rf_test_tool/downloadtool_select.png
     :align: center
@@ -118,33 +118,33 @@ Follow the steps below to flash the firmware:
 
 .. note::
 
-  How to check whether the chip has entered download mode:
+  To check whether the chip is in download mode:
 
-  1. Close the serial port of DownloadTool and open a general serial port assistant, such as `SerialPortUtility <http://alithon.com/downloads>`__;
-  2. Configure the serial port number and baud rate, pull down the Boot pin, re-power the chip, and the serial port assistant will print the log like ``waiting for download``;
-  3. Close the serial port assistant, open DownloadTool, and start flashing;
-  4. After the flashing is completed, pull up the Boot pin, and re-power the chip to enter operation mode. If there are any abnormal behaviors, use the serial port assistant to check.
+  1. Close the DownloadTool serial port and open a general serial port assistant, such as `SerialPortUtility <http://alithon.com/downloads>`__.
+  2. Set the serial port number and baud rate, pull down the Boot pin, and re-power the chip. The serial port assistant prints a log such as ``waiting for download``.
+  3. Close the serial port assistant, open DownloadTool, and start flashing.
+  4. When flashing is completed, pull up the Boot pin and re-power the chip to enter operation mode. If any abnormal behavior occurs, check it with the serial port assistant.
 
 .. note::
 
-    By default, DownloadTool flashes to RAM. To specify a flash address, you need to switch to flashing to flash first.
+    DownloadTool flashes to RAM by default. To set a flash address, switch to flashing to flash first.
 
 .. _power-limit-tool:
 
 PowerLimitTool
 ---------------------------------
 
-PowerLimitTool generates single-country and multi-country phy_init_bin files by configuring Wi-Fi output power to ensure your products meet the regulatory requirements of different countries or regions.
+PowerLimitTool configures Wi-Fi output power and generates single-country and multi-country phy_init_bin files, so that your products meet the regulatory requirements of different countries or regions.
 
 .. note::
 
-  The following methods can be used to limit Wi-Fi power. If multiple methods are used together, the minimum power value will be taken:
+  The following methods can limit Wi-Fi power. When you use more than one, the lowest power value applies:
 
-  1. Use the API (``esp_wifi_set_max_tx_power``) after calling ``esp_wifi_start`` to limit the maximum Wi-Fi output power. For details, refer to `API <https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_wifi.html#_CPPv425esp_wifi_set_max_tx_power6int8_t>`__;
-  2. Configure ``Max Wi-Fi TX Power`` in Menuconfig, which serves the same function as the API mentioned above and can limit the maximum output power.
-  3. Use the ``Phy Init Bin`` feature to generate the phy_init_data.bin file. For details, refer to this document.
+  1. Call the API ``esp_wifi_set_max_tx_power`` after ``esp_wifi_start`` to limit the maximum Wi-Fi output power. See the `API <https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_wifi.html#_CPPv425esp_wifi_set_max_tx_power6int8_t>`__.
+  2. Set ``Max Wi-Fi TX Power`` in menuconfig. It provides the same function as the API above.
+  3. Use the ``Phy Init Bin`` feature to generate the phy_init_data.bin file. For details, refer to the introduction below.
 
-Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLimitTool`` from the dropdown box to open PowerLimitTool.
+In the main EspRFTestTool interface, click ``Tool`` and select ``PowerLimitTool`` from the dropdown list to open the PowerLimitTool interface.
 
 .. figure:: ../../../_static/rf_test_tool/powerlimit_open.png
     :align: center
@@ -152,7 +152,7 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
     Entry to PowerLimitTool
 
-1. In the main interface of PowerLimitTool, click the ``Chip`` dropdown box to view the chips supported by the tool and select a chip (This section takes ESP32-C3 as an example).
+1. In the main interface of PowerLimitTool, click the ``Chip`` dropdown list to view the chips supported by the tool and select a chip (This section takes ESP32-C3 as an example).
 
 .. figure:: ../../../_static/rf_test_tool/powerlimit_main.png
     :align: center
@@ -168,19 +168,19 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
     Importing TX Power Setting Table
 
-3. Click ``Open Table``, modify the power value in the corresponding country code table, and click ``Save Table``.
+3. Click ``Open Table``, change the power value in the country code table, and click ``Save Table``.
 
 .. note::
 
   How to modify power values:
 
-  1. Fill in the power value based on the certification result (the certification provides the power attenuation value) (Power value = Target power - Attenuation value/4).
-  2. If ``Actual_Result`` is modified, the Target power in the above formula needs to be changed to ``Actual_Result``.
-  3. Adding or deleting table content is not allowed. For example, FCC only supports channels 1 – 11, so it is recommended to keep the power values of channels 12 – 13 in this table the same as channel 11 instead of deleting them;
-  4. Except for low and high channels, the power values of other channels should be set to the same as the middle channel;
-  5. The NA section cannot be modified. If the ``Certification Code`` cannot be selected from the dropdown box , it indicates that the table has been modified and needs to be restored.
+  1. Fill in the power value based on the certification result, which gives the power attenuation: power value = target power - attenuation value / 4.
+  2. If you change ``Actual_Result``, use ``Actual_Result`` in place of the target power in the formula above.
+  3. Do not add or delete table content. For example, FCC supports channels 1 – 11 only, so it is recommended to keep the power values of channels 12 – 13 in this table the same as channel 11, and not delete them.
+  4. Except for the low and high channels, the power values of the other channels should be set to the same as the middle channel.
+  5. The NA section cannot be modified. If the ``Certification Code`` dropdown list cannot be pulled down, it indicates that the table has been modified and needs to be restored.
 
-4. After saving the power changes, select the required certification from the ``Certification Code`` dropdown, then click ``Generate`` to generate the phy_init_bin file for the corresponding country code.
+4. After you save the power changes, select the certification you need from the ``Certification Code`` dropdown list and click ``Generate`` to generate the phy_init_bin file for that country code.
 
 .. figure:: ../../../_static/rf_test_tool/powerlimit_country.png
     :align: center
@@ -190,20 +190,20 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
 .. note::
 
-  Description of TX Power Setting Table parameters:
+  TX Power Setting table parameters:
 
-  1. **Config_Switch**: Enable ``Power_By_Rate`` and ``Power_Limit``. Both are set to ``Yes`` by default, indicating they can be adjusted.
-  2. **PowerByRate_TargetPower**: Target power for each rate. It is recommended to keep the default value.
-  3. **Country_Table**: Currently supported countries (regions). It is extensible.
-  4. **Actual_Result**: Actual power of the module. The target power is used by default.
-  5. **Default**: Power configuration in the "Default" country code, usually used to identify the power configuration before setting the country code.
-  6. **SRRC_1**: Power configuration of the "SRRC" country code, applicable to Mainland China.
-  7. **FCC_2**: Power configuration of the "FCC" country code, applicable to the United States.
-  8. **CE_3**: Power configuration of the "CE" country code, applicable to Europe.
-  9. **NCC_4**: Power configuration of the "NCC" country code, applicable to Taiwan.
-  10. **KCC_5**: Power configuration of the "KCC" country code, applicable to South Korea.
-  11. **TELEC_6**: Power configuration of the "TELEC" (formerly known as "MIC") country code, applicable to Japan.
-  12. **IC_7**: Power configuration of the "IC" country code, applicable to Canada.
+  1. **Config_Switch**: enables ``Power_By_Rate`` and ``Power_Limit``. Both are set to ``Yes`` by default, which means they can be adjusted.
+  2. **PowerByRate_TargetPower**: target power for each rate. It is recommended to keep the default value.
+  3. **Country_Table**: currently supported countries (regions). It is extensible.
+  4. **Actual_Result**: measured power of the module. The target power is used by default.
+  5. **Default**: power configuration for the "Default" country code, used before the country code is determined.
+  6. **SRRC_1**: power configuration for the "SRRC" country code, used in Mainland China.
+  7. **FCC_2**: power configuration for the "FCC" country code, used in the United States.
+  8. **CE_3**: power configuration for the "CE" country code, used in Europe.
+  9. **NCC_4**: power configuration for the "NCC" country code, used in Taiwan.
+  10. **KCC_5**: power configuration for the "KCC" country code, used in South Korea.
+  11. **TELEC_6**: power configuration for the "TELEC" (formerly "MIC") country code, used in Japan.
+  12. **IC_7**: power configuration for the "IC" country code, used in Canada.
 
 .. figure:: ../../../_static/rf_test_tool/powerlimit_generate.png
     :align: center
@@ -213,10 +213,10 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
 .. note::
 
-    1. The dropdown list of `Certification Code` includes options for a single certification, ``Multiple Country``, and ``Custom``.
-    2. Selecting a single certification will generate a single phy_init_bin file for that certification, which contains a total of 128 bytes except the verification control information.
-    3. Selecting ``Multiple Country`` will generate a multiple-country phy_init_bin file that contains the default configuration and seven others for SRRC, FCC, CE, NCC, KCC, TELEC, and IC. The file contains 8*128 bytes.
-    4. Selecting `Custom` will generate a single or multiple certification bin files based on your choice.
+    1. The ``Certification Code`` dropdown list includes options for a single certification, ``Multiple Country``, and ``Custom``.
+    2. A single certification generates one phy_init_bin file for that certification. The file contains 128 bytes, excluding the verification control information.
+    3. ``Multiple Country`` generates one multi-country phy_init_bin file that contains the default configuration and seven more for SRRC, FCC, CE, NCC, KCC, TELEC, and IC. The file contains 8 * 128 bytes.
+    4. ``Custom`` generates a single-country or multi-country phy_init_bin file based on your selection.
 
 {IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_COPY:default="Contact Espressif for the latest firmware", esp32="|ESP32 RF Non-Signaling Test Firmware|", esp32c2="|ESP32-C2 RF Non-Signaling Test Firmware (26 MHz) or ESP32-C2 RF Non-Signaling Test Firmware (40 MHz)|", esp32c3="|ESP32-C3 RF Non-Signaling Test Firmware|", esp32c6="|ESP32-C6 RF Non-Signaling Test Firmware|", esp32s2="|ESP32-S2 RF Non-Signaling Test Firmware|", esp32s3="|ESP32-S3 RF Non-Signaling Test Firmware|", esp8266="|ESP8266 RF Non-Signaling Test Firmware (26 MHz) or ESP8266 RF Non-Signaling Test Firmware (40 MHz)|", esp32h2="|ESP32-H2 RF Non-Signaling Test Firmware|"}
 
@@ -224,13 +224,13 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
 5. Verify whether phy_init_bin is effective using Non-Signaling or Signaling Test. Taking Non-Signaling Test as an example, first use the `DownloadTool`_ to download the generated phy_init_bin file to the testing product.
 
-- Select ``DownloadTool`` from ``Tool`` dropdown list to enter the ``DownloadTool`` interface.
-- Flash the phy_init_bin file and corresponding RF test firmware to ``flash`` by referring to the instructions stated `DownloadTool`_.
+- Select ``DownloadTool`` from the ``Tool`` dropdown list to open the ``DownloadTool`` interface.
+- Following the steps in `DownloadTool`_, flash the phy_init_bin file and the matching RF test firmware to ``flash``.
 - The flash address for phy_init_bin is ``0x1fc000`` and the flash address for the RF test firmware {IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_COPY} is {IDF_TARGET_RF_NON_SIGNALING_FIRMWARE_ADDRESS}.
 
 .. note::
 
-    Regarding the Signaling Test, you can simply replace the original phy_init_bin. Please refer to the relevant documents in :doc:`RF Test Items <../rf_test_items/index>`.
+    For a signaling test, replace the existing phy_init_bin. See the documents in :doc:`RF Test Items <../rf_test_items/index>`.
 
 .. figure:: ../../../_static/rf_test_tool/phyinit_download_start.png
     :align: center
@@ -238,16 +238,16 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
     Flash phy_init_bin File
 
-6. Use a Wi-Fi tester to measure the output power and check whether phy_init_bin is effective.
+6. Measure the output power with a Wi-Fi tester and check whether phy_init_bin takes effect.
 
 - Open `EspRFTestTool`_.
-- Select corresponding ``ChipType``, ``COM``, ``BaudRate``, and click ``Open`` to open the serial port.
-- Open the ``WiFi Test`` tab, and select ``Test Mode``, ``Rate``, ``BandWidth`` and ``Channel``.
-- Set ``Attenuation`` to 0, and ``Duty Cycle`` to 10%.
-- With ``Certification EN`` unchecked, i.e., Phy init not enabled, the tool tests the initial performance of modules.
-- With ``Certification EN`` checked, i.e., Phy init enabled, the tool tests the performance for certification.
-- The default address for flashing phy_init_bin is 0x1fc000. If the flashing address changes, update it here.
-- For Multiple Country, you can select the certification country codes it includes in the ``Certification Code``.
+- Select ``ChipType``, ``COM``, and ``BaudRate``, then click ``Open`` to open the serial port.
+- Open the ``WiFi Test`` tab and select ``Test Mode``, ``Rate``, ``BandWidth``, and ``Channel``.
+- Set ``Attenuation`` to 0 and ``Duty Cycle`` to 10%.
+- With ``Certification EN`` unchecked, Phy init is not enabled. Click ``start`` to transmit packets; the measured power represents the initial performance of the module.
+- With ``Certification EN`` checked, Phy init is enabled. Click ``start`` to transmit packets; the measured power represents the power performance for certification.
+- phy_init_bin is flashed to ``0x1fc000`` by default. If the flash address changes, update it here.
+- For Multiple Country, select the certification country code it contains in ``Certification Code``.
 
 .. figure:: ../../../_static/rf_test_tool/powerlimittool_rf_test_setting.png
     :align: center
@@ -288,7 +288,7 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
 .. only:: esp32c2
 
-    Typical Average Output Power Value of {IDF_TARGET_NAME}
+    Typical Average Output Power of {IDF_TARGET_NAME}
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     .. list-table::
@@ -344,7 +344,7 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
 .. only:: esp32s3
 
-    Typical Average Output Power Value of {IDF_TARGET_NAME}
+    Typical Average Output Power of {IDF_TARGET_NAME}
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     .. list-table::
@@ -440,7 +440,7 @@ Under the main interface of EspRFTestTool, click ``Tool``, and select ``PowerLim
 
 .. only:: esp32c6
 
-    Typical average output power value of {IDF_TARGET_NAME}
+    Typical Average Output Power of {IDF_TARGET_NAME}
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     .. list-table::
